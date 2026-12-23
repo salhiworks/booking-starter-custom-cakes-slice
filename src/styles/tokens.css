@@ -1,0 +1,73 @@
+/* Every value this design uses. The page's own CSS (site.css) and the booking sheet (booking.css) read them;
+   --accent and its three derived tones are set at run time from the owner's colour (src/lib/accent.ts). */
+:root {
+  /* The five flavours. Each one owns a stripe of the first screen, a tab of the header and a layer of the price list. */
+  --pistachio: #cde0b0;
+  --chocolate: #3a1d12;
+  --vanilla: #fff3d6;
+  --apricot: #f7b267;
+  /* …and raspberry, which is the owner's colour: --accent. */
+
+  --paper: var(--vanilla);
+  --raised: #fffaeb;
+  --ink: var(--chocolate);
+  --soft: #55372a; /* reading text on vanilla: 9:1 */
+  --muted: #7a5a49; /* small text on vanilla: 5.6:1 */
+  --line: #e3d2ae;
+  --dark: var(--chocolate);
+  --on-dark: var(--vanilla);
+  --danger: #a3180f;
+
+  --accent: #b0184a;
+  --on-accent: #fff3d6;
+  --accent-ink: #a21644;
+  --accent-light: #f0a0b8;
+
+  /* Type */
+  --font-display: 'Caprasimo', 'Cooper Black', Georgia, serif;
+  --font-text: 'Quicksand Variable', 'Quicksand', 'Trebuchet MS', sans-serif;
+  --font-label: var(--font-text);
+
+  /* Shape and rhythm: square cuts everywhere. The only curves are in the letters and the buttercream. */
+  --radius: 0px;
+  --radius-lg: 0px;
+  --gutter: clamp(1.125rem, 1.7vw, 2rem);
+  --bar: 4.5rem; /* the header */
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+  --knife: 0.55s cubic-bezier(0.3, 0.75, 0.2, 1); /* everything that slides like a stripe */
+
+  /* The booking sheet (booking.css reads only these) */
+  --bk-bg: var(--vanilla);
+  --bk-ink: var(--ink);
+  --bk-soft: var(--soft);
+  --bk-muted: #74543f;
+  --bk-line: #dcc89f;
+  --bk-line-strong: #93745a; /* borders of inputs: 3:1 or more on --bk-field */
+  --bk-field: var(--raised);
+  --bk-wash: color-mix(in srgb, var(--pistachio) 60%, transparent);
+  --bk-accent: var(--accent);
+  --bk-on-accent: var(--on-accent);
+  --bk-accent-ink: var(--accent-ink);
+  --bk-danger: var(--danger);
+  --bk-head-bg: var(--accent);
+  --bk-head-ink: var(--on-accent);
+  --bk-head-line: var(--accent);
+  --bk-summary-bg: var(--pistachio);
+  --bk-summary-ink: var(--ink);
+  --bk-summary-muted: #56432f;
+  --bk-summary-line: color-mix(in srgb, var(--chocolate) 22%, transparent);
+  --bk-veil: rgb(58 29 18 / 0.62);
+  --bk-radius: var(--radius);
+  --bk-radius-lg: var(--radius-lg);
+  --bk-day-radius: var(--radius);
+  --bk-title-font: var(--font-display);
+  --bk-title-weight: 400;
+  --bk-title-tracking: 0;
+  --bk-title-case: none;
+  --bk-label-font: var(--font-label);
+  --bk-label-weight: 700;
+  --bk-label-size: 0.8125rem;
+  --bk-label-case: none;
+  --bk-label-tracking: 0;
+  --bk-aside: 38%;
+}

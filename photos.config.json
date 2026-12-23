@@ -1,0 +1,19 @@
+{ "photos": [
+  { "name": "slice-pistachio", "master": "slice-pistachio", "ratio": "2:3", "width": 640, "widths": [420, 640], "position": "south", "alpha": true, "pad": 0 },
+  { "name": "slice-chocolate", "master": "slice-chocolate", "ratio": "2:3", "width": 640, "widths": [420, 640], "position": "south", "alpha": true, "pad": 0 },
+  { "name": "slice-lemon", "master": "slice-lemon", "ratio": "2:3", "width": 640, "widths": [420, 640], "position": "south", "alpha": true, "pad": 0 },
+  { "name": "slice-carrot", "master": "slice-carrot", "ratio": "2:3", "width": 640, "widths": [420, 640], "position": "south", "alpha": true, "pad": 0 },
+  { "name": "slice-apricot", "master": "slice-apricot", "ratio": "2:3", "width": 640, "widths": [420, 640], "position": "south", "alpha": true, "pad": 0 },
+  { "name": "lab-vanilla", "master": "lab-vanilla", "ratio": "85:128", "width": 760, "widths": [760] },
+  { "name": "lab-pistachio", "master": "lab-pistachio", "ratio": "85:128", "width": 760, "widths": [760] },
+  { "name": "lab-chocolate", "master": "lab-chocolate", "ratio": "85:128", "width": 760, "widths": [760] },
+  { "name": "lab-lemon", "master": "lab-lemon", "ratio": "85:128", "width": 760, "widths": [760] },
+  { "name": "lab-carrot", "master": "lab-carrot", "ratio": "85:128", "width": 760, "widths": [760] },
+  { "name": "cake-tiers", "master": "cake-tiers", "ratio": "4:5", "width": 1500, "widths": [700, 1500] },
+  { "name": "cake-piped", "master": "cake-piped", "ratio": "3:2", "width": 1500, "widths": [760, 1500] },
+  { "name": "cake-malt", "master": "cake-malt", "ratio": "3:2", "width": 1500, "widths": [760, 1500] },
+  { "name": "piping", "master": "piping", "ratio": "4:5", "width": 1400, "widths": [700, 1400] },
+  { "name": "plate", "master": "plate", "ratio": "16:9", "width": 2000, "widths": [1200, 2000] },
+  { "name": "plate-tall", "master": "plate-tall", "ratio": "9:16", "width": 900, "widths": [900] },
+  { "name": "counter", "master": "counter", "ratio": "16:9", "width": 2200, "widths": [900, 1500, 2200] }
+] }

@@ -1,0 +1,3 @@
+/* Two faces, Latin only. Caprasimo is sized to the width of the screen, so it never swaps in from another face. */
+@font-face { font-family: 'Caprasimo'; font-display: block; src: url('@fontsource/caprasimo/files/caprasimo-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Quicksand Variable'; font-display: swap; font-weight: 300 700; src: url('@fontsource-variable/quicksand/files/quicksand-latin-wght-normal.woff2') format('woff2'); }
