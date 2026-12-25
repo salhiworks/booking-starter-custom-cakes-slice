@@ -528,3 +528,25 @@ html { scroll-padding-top: var(--bar); }
   .sheet .actions .button, .sheet .button { font-size: 1.0625rem; padding-inline: 1.1rem; }
 }
 @media (max-width: 899px) { .sheet .summary { top: -1.25rem; } }
+
+/* A long business name wraps between its words inside the header on phones; a name that fits on one line looks the same as before. */
+@media (max-width: 767.98px) {
+  .site-header {
+    height: auto;
+    min-height: var(--bar);
+  }
+
+  .site-header .wordmark {
+    flex-shrink: 1000;
+    min-width: min-content;
+    margin-block: 0.25rem;
+    overflow: visible;
+    white-space: normal;
+    text-wrap: balance;
+  }
+
+  .site-header :is(.header-book, .menu-toggle) {
+    align-self: stretch;
+    height: auto;
+  }
+}
